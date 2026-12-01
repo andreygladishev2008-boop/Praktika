@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Prakt 1</string>
+    <string name="registration">Регистрация</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="signIn">Войти</string>
+    <string name="meet">Введите логин и пароль</string>
+    <string name="calc">Кредитный калькулятор</string>
+    <string name="howMuch">Сколько вам нужно</string>
+    <string name="intTime">введите срок кредита</string>
+    <string name="time">срок кредита</string>
+    <string name="calculate">Рассчитать</string>
+    <string name="show">ежемесячный платеж</string>
+    <string name="min">от 30 000</string>
+    <string name="max">до 100 000</string>
+    <string name="sum">Сумма кредита</string>
+</resources>

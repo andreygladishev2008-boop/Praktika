@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/v4"/>
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:text="@string/registration"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:textColor="@color/green"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:orientation="vertical"
+        android:background="@color/green"
+        android:layout_marginTop="41dp"
+        android:gravity="top">
+
+        <TextView
+            android:layout_width="283dp"
+            android:layout_height="38dp"
+            android:hint="@string/meet"
+            android:textColor="@color/black"
+            android:layout_marginTop="65dp"
+            android:gravity="center_vertical"
+            android:textColorHint="@color/black"
+            android:layout_gravity="center_horizontal"
+            android:textStyle="bold"/>
+        <EditText
+            android:layout_width="282dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/login"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:textColorHint="@color/black"
+            android:layout_marginTop="10dp"
+            android:id="@+id/etLogin"/>
+        <EditText
+            android:layout_width="282dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/password"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:textColorHint="@color/black"
+            android:layout_marginTop="30dp"
+            android:id="@+id/etPassword"/>
+        <Button
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:backgroundTint="@color/darkGreen"
+            android:text="@string/signIn"
+            android:textAllCaps="true"
+            android:layout_gravity="center_horizontal"
+            android:textSize="23dp"
+            android:textStyle="bold"
+            android:layout_marginTop="183dp"
+            android:id="@+id/btnLogin"/>
+    </LinearLayout>
+</LinearLayout>

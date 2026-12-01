@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="375dp"
+        android:layout_height="65dp"
+        android:text="@string/calc"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="65dp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:orientation="vertical"
+        android:background="@color/green"
+        android:layout_marginTop="41dp"
+        android:gravity="top">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="268dp"
+            android:layout_height="30dp"
+            app:cardCornerRadius="10dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="34dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sum"
+                android:layout_gravity="center_horizontal"
+                android:textStyle="bold"
+                android:textSize="18dp"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:id="@+id/tvResSum"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="160dp"
+            android:layout_height="35dp"
+            android:background="@color/white"
+            app:cardCornerRadius="10dp"
+            android:layout_marginTop="50dp"
+            android:layout_gravity="center_horizontal">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/time"
+                android:textSize="11dp"
+                android:background="@color/white"
+                android:gravity="top|center_horizontal"
+                android:layout_marginTop="5dp"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:id="@+id/tvResTerm"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="268dp"
+            android:layout_height="55dp"
+            android:background="@color/white"
+            app:cardCornerRadius="20dp"
+            android:layout_marginTop="25dp"
+            android:layout_gravity="center_horizontal">
+            <EditText
+                android:layout_width="156dp"
+                android:layout_height="wrap_content"
+                android:text="@string/show"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:layout_marginTop="8dp"
+                android:background="@color/white"
+                android:layout_gravity="center_horizontal"
+                android:textAlignment="center"
+                android:maxLines="2"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:id="@+id/tvResPayment"/>
+
+        <Button
+            android:id="@+id/btnBackToStart"
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:backgroundTint="@color/darkGreen"
+            android:text="@string/registration"
+            android:layout_gravity="center_horizontal"
+            android:textSize="23dp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+
+    <ImageButton
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/arrow"
+        android:background="transparent"
+        android:scaleType="fitCenter"
+        android:layout_marginLeft="12dp"
+        android:id="@+id/tvBackToMenu"/>
+
+    <TextView
+        android:layout_width="375dp"
+        android:layout_height="65dp"
+        android:text="@string/calc"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:orientation="vertical"
+        android:background="@color/green"
+        android:layout_marginTop="41dp"
+        android:gravity="top">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="34dp">
+
+            <LinearLayout
+                android:layout_width="350dp"
+                android:layout_height="70dp"
+                android:layout_gravity="center"
+                android:orientation="vertical"
+                android:background="@color/white">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/howMuch"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginLeft="20dp"/>
+
+                <SeekBar
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:min="30000"
+                    android:max="100000"
+                    android:progress="55000"
+                    android:layout_gravity="center"
+                    android:thumbTint="@color/green"
+                    android:id="@+id/seekBarAmount"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/min"
+                        android:textSize="12dp"
+                        android:layout_marginLeft="15dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/max"
+                        android:textSize="12dp"
+                        android:layout_marginLeft="205dp"
+                        android:layout_marginRight="15dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+<androidx.cardview.widget.CardView
+    android:layout_width="160dp"
+    android:layout_height="35dp"
+    android:background="@color/white"
+    app:cardCornerRadius="10dp"
+    android:layout_marginTop="20dp"
+    android:layout_gravity="center_horizontal">
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/intTime"
+        android:textSize="11dp"
+        android:background="@color/white"
+        android:gravity="top|center_horizontal"
+        android:layout_marginTop="5dp"
+        android:id="@+id/tvTerm"/>
+</androidx.cardview.widget.CardView>
+
+        <Button
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:backgroundTint="@color/darkGreen"
+            android:text="@string/calculate"
+            android:textAllCaps="true"
+            android:layout_gravity="center_horizontal"
+            android:textSize="23dp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:id="@+id/btnCalculate"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="160dp"
+            android:layout_height="55dp"
+            android:background="@color/white"
+            app:cardCornerRadius="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center_horizontal">
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/show"
+                android:textStyle="bold"
+                android:textSize="14dp"
+                android:layout_marginTop="8dp"
+                android:background="@color/white"
+                android:gravity="top|center_horizontal"
+                android:id="@+id/tvResult"/>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+</LinearLayout>
