@@ -12,7 +12,7 @@
         android:layout_width="55dp"
         android:layout_height="wrap_content"
         android:src="@drawable/arrow"
-        android:background="transparent"
+        android:background="@android:color/transparent"
         android:scaleType="fitCenter"
         android:layout_marginLeft="12dp"
         android:id="@+id/tvBackToMenu"/>

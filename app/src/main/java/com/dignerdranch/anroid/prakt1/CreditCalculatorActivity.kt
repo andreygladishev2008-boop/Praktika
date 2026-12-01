@@ -1,10 +1,14 @@
 package com.dignerdranch.anroid.prakt1
 
+import android.os.Bundle
+import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageButton
 import android.widget.SeekBar
 import android.widget.TextView
+import android.widget.Toast
+import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
-
 class CreditCalculatorActivity : AppCompatActivity() {
 
     private lateinit var tvAmount: TextView
@@ -15,14 +19,13 @@ class CreditCalculatorActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_credit_calculator)
+        setContentView(R.layout.calculator)
 
-        tvAmount = findViewById(R.id.tvAmount)
         seekBarAmount = findViewById(R.id.seekBarAmount)
-        etTerm = findViewById(R.id.etTerm)
+        etTerm = findViewById(R.id.tvTerm)
         tvResult = findViewById(R.id.tvResult)
         val btnCalculate = findViewById<Button>(R.id.btnCalculate)
-        val tvBack = findViewById<TextView>(R.id.tvBackToMenu)
+        val tvBack = findViewById<ImageButton>(R.id.tvBackToMenu)
 
         seekBarAmount.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(seekBar: SeekBar?, progress: Int, fromUser: Boolean) {
