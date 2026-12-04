@@ -59,6 +59,7 @@
             android:textColorHint="@color/black"
             android:layout_marginTop="30dp"
             android:id="@+id/etPassword"/>
+
         <Button
             android:layout_width="350dp"
             android:layout_height="70dp"
